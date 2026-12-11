@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 30);
 
   const techDetails = {
-    python: { title: "Python", badge: "BACKEND & LÓGICA", desc: "Scripts de diagnóstico, parseo de datos y arquitectura de servicios eficientes.", meta: "STACK: PySerial, FastAPI, POO" },
+    python: { title: "Python", badge: "LÓGICA", desc: "Lenguaje para practicar y entender la lógica de la programación, antes de comenzar a aprender JavaScript.", meta: "STACK: PySerial, FastAPI, POO" },
     javascript: { title: "JavaScript", badge: "INTERACCIÓN", desc: "Manipulación de DOM de alto rendimiento, comunicación asíncrona y visualización reactiva.", meta: "STACK: ES6+, Canvas API, DOM" },
     htmlcss: { title: "HTML / CSS", badge: "ESTRUCTURA Y ESTILO", desc: "Maquetación semántica, diseño responsivo y animaciones de alto rendimiento.", meta: "STACK: Flexbox, Grid, Animaciones CSS" },
     sql: { title: "MySQL", badge: "DATOS", desc: "Diseño de bases de datos relacionales, consultas optimizadas y gestión de registros.", meta: "STACK: SQL, Normalización, Joins" },
