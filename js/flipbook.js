@@ -5,13 +5,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const projects = [
     {
       slot: '01',
-      category: 'FRONTEND // DISPONIBLE',
-      title: 'Karenflix',
-      desc: 'Plataforma de streaming con interfaz tipo catálogo, diseño responsivo y navegación fluida. Construida con enfoque en experiencia de usuario y arquitectura limpia.',
-      tech: 'HTML · CSS · JavaScript . express . Node.js',
-      image: 'img/karenflix.png',
-      url: 'https://github.com/ixenbrandonestiben-lang/karenflix-frontend',
-      status: 'ESTADO: DISPONIBLE'
+      category: 'DESKTOP // EN CONSTRUCCIÓN',
+      title: 'Lab Animaciones',
+      desc: 'Aplicación de escritorio offline con 100 niveles prácticos para aprender animación web.',
+      tech: 'JavaScript · HTML · CSS · SVG · Canvas · GSAP',
+      url: 'https://github.com/ixenbrandonestiben-lang/lab-animaciones',
+      status: 'ESTADO: EN CONSTRUCCIÓN'
     },
     {
       slot: '02',
