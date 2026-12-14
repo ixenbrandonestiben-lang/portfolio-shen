@@ -83,6 +83,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'Node.js · MySQL',
       url: 'https://github.com/ixenbrandonestiben-lang/acme_school',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '10',
+      category: 'EDUCACIÓN // DISPONIBLE',
+      title: 'Simulador de Neurona Artificial',
+      desc: 'Simulador visual e interactivo que explica cómo una neurona artificial procesa entradas, pesos y sesgos.',
+      tech: 'HTML5 · CSS3 · JavaScript ES Modules',
+      url: 'https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
