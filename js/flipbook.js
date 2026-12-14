@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Librería Estudio Backend',
       desc: 'API REST para una plataforma de comercio electrónico de librería, con inventario transaccional.',
       tech: 'Node.js · Express · MySQL · Docker',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-libreria-api.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend',
       status: 'ESTADO: DISPONIBLE'
     },
