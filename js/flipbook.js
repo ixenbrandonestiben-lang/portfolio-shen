@@ -56,6 +56,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'Electron · JavaScript',
       url: 'https://github.com/ixenbrandonestiben-lang/orbi',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '07',
+      category: 'FRONTEND // DISPONIBLE',
+      title: 'KarenFlix',
+      desc: 'Aplicación web para explorar películas, consultar reseñas y guardar favoritos.',
+      tech: 'HTML · CSS · JavaScript · Node.js',
+      url: 'https://github.com/ixenbrandonestiben-lang/karenflix-frontend',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
