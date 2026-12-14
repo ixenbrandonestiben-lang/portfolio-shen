@@ -65,6 +65,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'HTML · CSS · JavaScript · Node.js',
       url: 'https://github.com/ixenbrandonestiben-lang/karenflix-frontend',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '08',
+      category: 'FRONTEND // DISPONIBLE',
+      title: 'Portfolio Shen',
+      desc: 'Portafolio web interactivo y modular que combina mecánica automotriz con arquitectura de software.',
+      tech: 'HTML · CSS · JavaScript',
+      url: 'https://github.com/ixenbrandonestiben-lang/portfolio-shen',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
