@@ -24,12 +24,11 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       slot: '03',
       category: 'FRONTEND // DISPONIBLE',
-      title: 'Simulador de Neurona Artificial',
-      desc: 'Simulador interactivo y visual paso a paso de una neurona artificial que muestra en tiempo real cómo se combinan la entrada, el peso, el sesgo y la función de activación para generar una salidA.',
-      tech: 'HTML . CSS . Javascript',
-      image: 'img/simulador-neurona-ia.png',
-      url: 'https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator',
-      status: 'ESTADO: DISPONIBLE.'
+      title: 'Librería Estudio',
+      desc: 'Frontend modular para una tienda en línea de libros, integrado con su API de comercio electrónico.',
+      tech: 'HTML5 · CSS3 · JavaScript · Nginx',
+      url: 'https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend',
+      status: 'ESTADO: DISPONIBLE'
     },
     {
       slot: '04',
