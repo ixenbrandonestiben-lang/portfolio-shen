@@ -79,6 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Portfolio Shen',
       desc: 'Portafolio web interactivo y modular que combina mecánica automotriz con arquitectura de software.',
       tech: 'HTML · CSS · JavaScript',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-portfolio.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/portfolio-shen',
       status: 'ESTADO: DISPONIBLE'
     },
