@@ -38,6 +38,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'Node.js · Express · MySQL · JWT',
       url: 'https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '05',
+      category: 'IA // DISPONIBLE',
+      title: 'Sibila Desk',
+      desc: 'Asistente de soporte IT que combina automatización de flujos, búsqueda vectorial y modelos de lenguaje.',
+      tech: 'n8n · Qdrant · Gemini',
+      url: 'https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
