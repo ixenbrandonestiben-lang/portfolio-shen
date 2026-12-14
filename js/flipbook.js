@@ -103,6 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Simulador visual e interactivo que explica cómo una neurona artificial procesa entradas, pesos y sesgos.',
       tech: 'HTML5 · CSS3 · JavaScript ES Modules',
       image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-neurona.svg',
+      demo: 'https://ixenbrandonestiben-lang.github.io/artificial-neuron-simulator/',
       url: 'https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator',
       status: 'ESTADO: DISPONIBLE'
     },
