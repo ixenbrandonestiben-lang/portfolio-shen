@@ -72,6 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Aplicación web para explorar películas, consultar reseñas y guardar favoritos.',
       tech: 'HTML · CSS · JavaScript · Node.js',
       image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-karenflix.svg',
+      demo: 'https://ixenbrandonestiben-lang.github.io/karenflix-frontend/',
       url: 'https://github.com/ixenbrandonestiben-lang/karenflix-frontend',
       status: 'ESTADO: DISPONIBLE'
     },
