@@ -89,6 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'ACME School',
       desc: 'Sistema académico modular de línea de comandos para gestionar información escolar.',
       tech: 'Node.js · MySQL',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-acme-school.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/acme_school',
       status: 'ESTADO: DISPONIBLE'
     },
