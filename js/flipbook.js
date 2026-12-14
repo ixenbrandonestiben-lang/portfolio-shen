@@ -32,13 +32,12 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       slot: '04',
-      category: 'FRONTEND // DISPONIBLE',
-      title: 'BEE',
-      desc: 'Chatbot amigable, con personalidad chapina.',
-      tech: 'HTML . CSS . Javascript',
-      image: 'img/bee.png',
-      url: 'https://github.com/ixenbrandonestiben-lang/bee',
-      status: 'ESTADO: CONSTRUCCIÓN'
+      category: 'BACKEND // DISPONIBLE',
+      title: 'Biblioteca Villa API',
+      desc: 'API REST modular para la gestión de una biblioteca, con autenticación y base de datos relacional.',
+      tech: 'Node.js · Express · MySQL · JWT',
+      url: 'https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
