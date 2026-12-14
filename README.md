@@ -16,3 +16,4 @@ Portafolio web modular, escalable y de alto rendimiento que fusiona la estética
 - **Temas**: Modifica los colores en `css/variables.css`.
 - **Contenido**: Edita el texto directamente en `index.html` o los snippets en `js/ide.js`.
 - **Datos del Cubo**: Actualiza el objeto `techDetails` en `js/cube.js`.
+- **Proyectos destacados**: Mantén el array `projects` en `js/flipbook.js` sincronizado con la sección "Proyectos Destacados" del README del perfil. Cada proyecto puede incluir `image`, `demo` y `url` para mostrar su portada, demo en vivo y repositorio.

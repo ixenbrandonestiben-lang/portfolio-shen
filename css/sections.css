@@ -344,13 +344,23 @@ body.cursor-hidden * {
 .blueprint-media {
   position: relative;
   height: 140px;
+  width: 100%;
   margin: 18px 0;
+  padding: 0;
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid var(--accent);
   cursor: pointer;
   background: #0a0d0a;
+  color: inherit;
+  font: inherit;
+  text-align: left;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.blueprint-media:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .blueprint-media img {
@@ -395,6 +405,13 @@ body.cursor-hidden * {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
+  flex-wrap: wrap;
+}
+
+.blueprint-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
