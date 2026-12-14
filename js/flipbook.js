@@ -92,6 +92,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'HTML5 · CSS3 · JavaScript ES Modules',
       url: 'https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '11',
+      category: 'WEB // DISPONIBLE',
+      title: 'Iron Core',
+      desc: 'Aplicación para gestionar un gimnasio, con operaciones respaldadas por una base de datos.',
+      tech: 'Node.js · MySQL',
+      url: 'https://github.com/ixenbrandonestiben-lang/iron-core',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
