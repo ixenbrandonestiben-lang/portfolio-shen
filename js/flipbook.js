@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Biblioteca Villa API',
       desc: 'API REST modular para la gestión de una biblioteca, con autenticación y base de datos relacional.',
       tech: 'Node.js · Express · MySQL · JWT',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-biblioteca-api.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend',
       status: 'ESTADO: DISPONIBLE'
     },
