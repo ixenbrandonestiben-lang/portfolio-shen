@@ -149,12 +149,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function buildPage(p, side) {
     if (!p) return '';
     const mediaBlock = p.image
-      ? `<div class="blueprint-media" data-image="${p.image}" data-title="${p.title}">
+      ? `<button type="button" class="blueprint-media" data-image="${p.image}" data-title="${p.title}" aria-label="Ampliar imagen de ${p.title}">
            <img src="${p.image}" alt="${p.title}" loading="lazy"/>
-           <div class="blueprint-media-zoom">
+           <div aria-hidden="true" class="blueprint-media-zoom">
              <i data-lucide="maximize-2" style="width:16px;height:16px"></i>
            </div>
-         </div>`
+         </button>`
       : `<div class="blueprint-slot">[ ${p.tech} ]</div>`;
 
     const actionBlock = `
