@@ -30,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Frontend modular para una tienda en línea de libros, integrado con su API de comercio electrónico.',
       tech: 'HTML5 · CSS3 · JavaScript · Nginx',
       image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-libreria.svg',
+      demo: 'https://ixenbrandonestiben-lang.github.io/libreria-estudio-frontend/',
       url: 'https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend',
       status: 'ESTADO: DISPONIBLE'
     },
