@@ -47,6 +47,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'n8n · Qdrant · Gemini',
       url: 'https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '06',
+      category: 'DESKTOP // DISPONIBLE',
+      title: 'Orbi',
+      desc: 'Aplicación de escritorio con burbujas flotantes para organizar tareas y mostrar frases motivacionales.',
+      tech: 'Electron · JavaScript',
+      url: 'https://github.com/ixenbrandonestiben-lang/orbi',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
