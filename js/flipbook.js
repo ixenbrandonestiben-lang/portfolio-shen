@@ -194,6 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const btnPrev = document.getElementById('book-prev');
   const btnNext = document.getElementById('book-next');
   const bookIndicator = document.getElementById('book-indicator');
+  const flipbook = document.querySelector('.flipbook');
   let currentSpread = 0;
 
   function setSpread(index) {
@@ -208,6 +209,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   btnPrev.addEventListener('click', () => setSpread(currentSpread - 1));
   btnNext.addEventListener('click', () => setSpread(currentSpread + 1));
+  flipbook.addEventListener('keydown', event => {
+    if (event.target !== flipbook) return;
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      setSpread(currentSpread - 1);
+    } else if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      setSpread(currentSpread + 1);
+    }
+  });
 
   // Mostrar el primer spread
   setSpread(0);

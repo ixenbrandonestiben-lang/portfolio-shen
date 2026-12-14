@@ -162,16 +162,16 @@
       Cada proyecto representa una forma de aplicar la lógica y la disciplina para resolver problemas reales. Haz clic en una portada para verla en detalle.
     </p>
     <div class="flipbook-container gs-reveal">
-      <div class="flipbook">
+      <div aria-describedby="book-indicator" aria-label="Proyectos destacados. Usa las flechas izquierda y derecha para cambiar de páginas." class="flipbook" role="region" tabindex="0">
         <!-- 🆕 Los spreads se generan desde JS -->
         <div id="book-spreads"></div>
       </div>
       <div class="book-nav">
-        <button class="btn btn-secondary" id="book-prev">
+        <button aria-controls="book-spreads" aria-label="Ver proyectos anteriores" class="btn btn-secondary" id="book-prev">
           <i data-lucide="chevron-left" style="width:16px;height:16px"></i> Anterior
         </button>
-        <span class="page-indicator" id="book-indicator">PÁGINAS 1 - 2 // 4</span>
-        <button class="btn btn-secondary" id="book-next">
+        <span aria-atomic="true" aria-live="polite" class="page-indicator" id="book-indicator">PÁGINAS 1 - 2 // 4</span>
+        <button aria-controls="book-spreads" aria-label="Ver proyectos siguientes" class="btn btn-secondary" id="book-next">
           Siguiente <i data-lucide="chevron-right" style="width:16px;height:16px"></i>
         </button>
       </div>
