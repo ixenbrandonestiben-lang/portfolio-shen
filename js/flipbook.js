@@ -157,12 +157,18 @@ document.addEventListener('DOMContentLoaded', () => {
          </div>`
       : `<div class="blueprint-slot">[ ${p.tech} ]</div>`;
 
-    const actionBlock = p.url
-      ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="btn btn-primary blueprint-btn">
-           <span>Ver Proyecto</span>
-           <i data-lucide="external-link" style="width:14px;height:14px"></i>
-         </a>`
-      : `<span class="blueprint-btn-disabled mono">PRÓXIMAMENTE</span>`;
+    const actionBlock = `
+      <div class="blueprint-actions">
+        ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary blueprint-btn">
+          <span>Ver demo</span>
+          <i data-lucide="monitor-play" style="width:14px;height:14px"></i>
+        </a>` : ''}
+        ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="btn btn-primary blueprint-btn">
+          <span>Ver código</span>
+          <i data-lucide="github" style="width:14px;height:14px"></i>
+        </a>` : `<span class="blueprint-btn-disabled mono">PRÓXIMAMENTE</span>`}
+      </div>
+    `;
 
     return `
       <div class="book-page ${side}">
