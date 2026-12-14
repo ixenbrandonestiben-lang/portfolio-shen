@@ -74,6 +74,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tech: 'HTML · CSS · JavaScript',
       url: 'https://github.com/ixenbrandonestiben-lang/portfolio-shen',
       status: 'ESTADO: DISPONIBLE'
+    },
+    {
+      slot: '09',
+      category: 'CLI // DISPONIBLE',
+      title: 'ACME School',
+      desc: 'Sistema académico modular de línea de comandos para gestionar información escolar.',
+      tech: 'Node.js · MySQL',
+      url: 'https://github.com/ixenbrandonestiben-lang/acme_school',
+      status: 'ESTADO: DISPONIBLE'
     }
   ];
 
