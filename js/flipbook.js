@@ -59,6 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Orbi',
       desc: 'Aplicación de escritorio con burbujas flotantes para organizar tareas y mostrar frases motivacionales.',
       tech: 'Electron · JavaScript',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-orbi.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/orbi',
       status: 'ESTADO: DISPONIBLE'
     },
