@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Lab Animaciones',
       desc: 'Aplicación de escritorio offline con 100 niveles prácticos para aprender animación web.',
       tech: 'JavaScript · HTML · CSS · SVG · Canvas · GSAP',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-lab-animaciones.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/lab-animaciones',
       status: 'ESTADO: EN CONSTRUCCIÓN'
     },
