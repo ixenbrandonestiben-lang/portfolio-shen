@@ -14,12 +14,11 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       slot: '02',
-      category: 'FRONTEND // DISPONIBLE',
-      title: 'Biblioteca villa',
-      desc: ' Desde aquí puedes explorar libros, iniciar sesión y usar las herramientas de la biblioteca.',
-      tech: 'HTML . CSS . Javascript . express . Node.js',
-      image: 'img/biblioteca-villa.png',
-      url: 'https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-frontend',
+      category: 'BACKEND // DISPONIBLE',
+      title: 'Librería Estudio Backend',
+      desc: 'API REST para una plataforma de comercio electrónico de librería, con inventario transaccional.',
+      tech: 'Node.js · Express · MySQL · Docker',
+      url: 'https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend',
       status: 'ESTADO: DISPONIBLE'
     },
     {
