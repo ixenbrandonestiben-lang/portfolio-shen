@@ -109,6 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Iron Core',
       desc: 'Aplicación para gestionar un gimnasio, con operaciones respaldadas por una base de datos.',
       tech: 'Node.js · MySQL',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-iron-core.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/iron-core',
       status: 'ESTADO: DISPONIBLE'
     }
