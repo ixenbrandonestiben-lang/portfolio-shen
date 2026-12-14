@@ -49,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Sibila Desk',
       desc: 'Asistente de soporte IT que combina automatización de flujos, búsqueda vectorial y modelos de lenguaje.',
       tech: 'n8n · Qdrant · Gemini',
+      image: 'https://raw.githubusercontent.com/ixenbrandonestiben-lang/ixenbrandonestiben-lang/main/assets/proyecto-sibila.svg',
       url: 'https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag',
       status: 'ESTADO: DISPONIBLE'
     },
